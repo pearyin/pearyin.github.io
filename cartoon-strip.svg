@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 44">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fdfaf7"/><stop offset="1" stop-color="#f3e6e8"/></linearGradient>
+<g id="cat"><path d="M2 17V5l8 5c5-4 13-4 18 0l8-5v12c0 11-7 16-17 16S2 28 2 17Z" fill="currentColor" stroke="#9d8490" stroke-width="1.3" stroke-linejoin="round"/><circle cx="12" cy="19" r="1.2" fill="#665b65"/><circle cx="26" cy="19" r="1.2" fill="#665b65"/><path d="M17 23q2 3 4 0" fill="none" stroke="#9d8490" stroke-width="1.2" stroke-linecap="round"/><circle cx="8" cy="23" r="2" fill="#e9b8bc" opacity=".65"/><circle cx="30" cy="23" r="2" fill="#e9b8bc" opacity=".65"/></g>
+<g id="flower"><path d="M0 0v8" stroke="#a7b4a4" stroke-width="1.2"/><circle cy="-2" r="3" fill="#e9bcc8"/><circle cy="-2" r="1" fill="#f8e7cd"/></g>
+</defs>
+
+<path d="M18 33c55-8 103 7 156 0s100-5 154 0 104-7 155-1 113 5 161 0 70-2 82 0" fill="none" stroke="#d8b9c2" stroke-width="1.3" opacity=".9"/>
+<path d="M56 14h46m-23-4v8M635 12h45m-22-4v8" fill="none" stroke="#d9c5ca" stroke-width="1" opacity=".65"/>
+<g opacity=".9"><use href="#flower" x="135" y="29"/><use href="#flower" x="177" y="31"/><use href="#flower" x="559" y="30"/><use href="#flower" x="605" y="28"/></g>
+<use href="#cat" x="307" y="6" color="#f8e5d6"/><use href="#cat" x="353" y="4" color="#f4dce0"/><use href="#cat" x="399" y="6" color="#e8e9e3"/>
+<g fill="#d5aab8"><circle cx="218" cy="16" r="2"/><circle cx="526" cy="15" r="2"/><path d="M244 10l2 4 4 2-4 2-2 4-2-4-4-2 4-2zM495 9l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></g>
+</svg>
